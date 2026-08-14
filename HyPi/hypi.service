@@ -1,0 +1,13 @@
+[Unit]
+Description="Start the Service to control the X Arduinos"
+Wants=network-online.target
+After=network-online.targe
+
+[Service]
+ExecStart=/data/hypi/bootstrap
+WorkingDirectory=/data/hypi
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
+

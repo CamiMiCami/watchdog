@@ -1,0 +1,4 @@
+#!/bin/bash
+
+scp build/hyPi "otto:/data/sftp/ftp/pc_observer/core/hyPi_$(date +'%Y%m%d')"
+

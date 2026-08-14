@@ -1,0 +1,10 @@
+#!/bin/bash
+
+if [ ! -f hyPi ]
+then
+  scp hyperstone@otto:/data/sftp/ftp/pc_observer/core/hyPi_20171011 hyPi
+  scp hyperstone@otto:/data/sftp/ftp/pc_observer/config/* .
+fi
+
+./hyPi
+

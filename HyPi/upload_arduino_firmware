@@ -1,0 +1,5 @@
+#!/bin/bash
+
+username=${1:-}
+
+scp ./On_Off_Test/On_Off_Test.arduino.avr.nano.hex "${username}${username:+@}otto:/data/sftp/ftp/pc_observer/firmware/pc_observer_$(date +'%Y%m%d').hex"

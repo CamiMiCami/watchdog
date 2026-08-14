@@ -1,0 +1,15 @@
+build/
+*.swp
+
+/CMakeCache.txt
+/CMakeFiles/
+*.elf
+*.hex
+/AGENTS.md
+/.idea
+/.vscode
+
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
